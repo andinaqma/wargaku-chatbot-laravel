@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import "flatpickr/dist/flatpickr.min.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@layer base {
+    body {
+        @apply relative z-1 bg-whiten text-base font-normal text-body;
+    }
+}
+
+@layer components {}
+
+@layer utilities {
+
+    /* Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        /* IE and Edge */
+        scrollbar-width: none;
+        /* Firefox */
+    }
+
+    .chat-height {
+        @apply h-[calc(100vh_-_8.125rem)] lg: h-[calc(100vh_-_5.625rem)];
+    }
+
+    .inbox-height {
+        @apply h-[calc(100vh_-_8.125rem)] lg: h-[calc(100vh_-_5.625rem)];
+    }
+
+    /* Untuk Webkit (Chrome, Safari) */
+    .scrollable-content::-webkit-scrollbar {
+        width: 8px; /* Lebar scrollbar */
+    }
+
+    .scrollable-content::-webkit-scrollbar-track {
+        background: transparent; /* Latar belakang track */
+    }
+
+    .scrollable-content::-webkit-scrollbar-thumb {
+        background-color: rgba(0, 0, 0, 0); /* Warna thumb */
+        border-radius: 10px; /* Sudut membulat */
+    }
+
+    .scrollable-content::-webkit-scrollbar-thumb:hover {
+        background-color: rgba(0, 0, 0, 0); /* Warna saat hover */
+    }
+}
+/* Animasi masuk modal */
+#static-modal {
+    opacity: 0;
+    transform: scale(0.9); /* Mulai dari sedikit lebih kecil */
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Saat modal aktif (menambahkan kelas show-modal) */
+#static-modal.show-modal {
+    opacity: 1;
+    transform: scale(1);
+}
+

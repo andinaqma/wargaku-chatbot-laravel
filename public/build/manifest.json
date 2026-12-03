@@ -1,0 +1,29 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-BA5L9TIa.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-ud6xwYBv.js",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "vendor/power-components/livewire-powergrid/dist/powergrid.js"
+    ]
+  },
+  "resources/js/monitoring/pengaduan-masyarakat.js": {
+    "file": "assets/pengaduan-masyarakat-B4_cvy4U.js",
+    "src": "resources/js/monitoring/pengaduan-masyarakat.js",
+    "isEntry": true
+  },
+  "vendor/power-components/livewire-powergrid/dist/powergrid.js": {
+    "file": "assets/powergrid-Bc-G8wf8.js",
+    "src": "vendor/power-components/livewire-powergrid/dist/powergrid.js",
+    "isDynamicEntry": true
+  },
+  "vendor/power-components/livewire-powergrid/dist/tailwind.css": {
+    "file": "assets/tailwind-C70klKM_.css",
+    "src": "vendor/power-components/livewire-powergrid/dist/tailwind.css"
+  }
+}

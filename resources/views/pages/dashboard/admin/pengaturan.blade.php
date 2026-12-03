@@ -1,0 +1,21 @@
+<x-app-layout page="Pengaturan">
+    <div class="mb-6 flex flex-row gap-3 items-center justify-between">
+        <h2 class="text-xl font-bold text-graytitle dark:text-white">PENGATURAN</h2>
+
+        <nav>
+            <ol class="flex items-center gap-2">
+                <li>
+                    <a class="font-medium" href="{{ route('dashboard.index') }}">Dashboard /</a>
+                </li>
+                <li class="font-medium text-primary">Pengaturan</li>
+            </ol>
+        </nav>
+
+    </div>
+
+    <div class="w-full py-4 dark:bg-black px-8 mb-3 bg-white shadow-xl rounded-lg h-fit">
+        <div>
+            <livewire:pengaturan-table />
+        </div>
+    </div>
+</x-app-layout>
